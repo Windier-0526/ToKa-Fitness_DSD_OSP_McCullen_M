@@ -35,6 +35,12 @@ Michael - Shrewsbury Colleges Group > T-Level--DSD > OSP > Luke > week 1 - 30-11
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 _**INFORMATION:**_
 
+The languages used for the program is:
+- HTML - for the user seen end
+- CSS - for the design of the user seen end
+- PHP - for the controllers and to match the front-end with the back-end
+- SQL - for the database / back-end work
+
 The code will follow standard conventions these being:
 - PEP8 (where applicable)
 - separation of code per viewing location
